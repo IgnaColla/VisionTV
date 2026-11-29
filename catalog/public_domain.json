@@ -1,5 +1,5 @@
 {
-  "catalog_version": 1795318801,
+  "catalog_version": 1795925177,
   "items": [
     {
       "title": "About Bananas",
@@ -163,18 +163,18 @@
       "tmdb_id": 259783
     },
     {
-      "title": "Wartime Nutrition",
-      "type": "movie",
-      "archive_org_id": "WartimeN1943",
-      "year": 1943,
-      "tmdb_id": 578046
-    },
-    {
       "title": "Duck and Cover",
       "type": "movie",
       "archive_org_id": "DuckandC1951",
       "year": 1951,
       "tmdb_id": 52230
+    },
+    {
+      "title": "Wartime Nutrition",
+      "type": "movie",
+      "archive_org_id": "WartimeN1943",
+      "year": 1943,
+      "tmdb_id": 578046
     },
     {
       "title": "Sita Sings the Blues",
@@ -244,7 +244,7 @@
       "type": "movie",
       "archive_org_id": "TheNakedWitch",
       "year": null,
-      "tmdb_id": 92725
+      "tmdb_id": 100671
     },
     {
       "title": "Preventing the Spread of Disease",
@@ -352,18 +352,18 @@
       "tmdb_id": 28160
     },
     {
-      "title": "Killers From Space",
-      "type": "movie",
-      "archive_org_id": "Killers_from_space",
-      "year": 1954,
-      "tmdb_id": 23045
-    },
-    {
       "title": "Das Kabinett des Doktor Caligari ( The Cabinet of Dr. Caligari )",
       "type": "movie",
       "archive_org_id": "DasKabinettdesDoktorCaligariTheCabinetofDrCaligari",
       "year": 1919,
       "tmdb_id": 234
+    },
+    {
+      "title": "Killers From Space",
+      "type": "movie",
+      "archive_org_id": "Killers_from_space",
+      "year": 1954,
+      "tmdb_id": 23045
     },
     {
       "title": "New Adventures of Tarzan",
@@ -380,18 +380,18 @@
       "tmdb_id": 40091
     },
     {
-      "title": "As You Like It",
-      "type": "movie",
-      "archive_org_id": "AsYouLikeIt1936",
-      "year": 1936,
-      "tmdb_id": 43870
-    },
-    {
       "title": "Scarlet Street",
       "type": "movie",
       "archive_org_id": "ScarletStreet",
       "year": 1945,
       "tmdb_id": 17058
+    },
+    {
+      "title": "As You Like It",
+      "type": "movie",
+      "archive_org_id": "AsYouLikeIt1936",
+      "year": 1936,
+      "tmdb_id": 43870
     },
     {
       "title": "Royal Wedding",
@@ -401,18 +401,18 @@
       "tmdb_id": 18646
     },
     {
-      "title": "Meet John Doe",
-      "type": "movie",
-      "archive_org_id": "meet_john_doe",
-      "year": 1941,
-      "tmdb_id": 32574
-    },
-    {
       "title": "The Flying Deuces",
       "type": "movie",
       "archive_org_id": "TheFlyingDeuces",
       "year": 1939,
       "tmdb_id": 22999
+    },
+    {
+      "title": "Meet John Doe",
+      "type": "movie",
+      "archive_org_id": "meet_john_doe",
+      "year": 1941,
+      "tmdb_id": 32574
     },
     {
       "title": "Charlie Chaplin's \" The Pawnshop\"",
@@ -443,13 +443,6 @@
       "tmdb_id": 43386
     },
     {
-      "title": "Cosmos: War of the Planets",
-      "type": "movie",
-      "archive_org_id": "Cosmos_War_of_the_Planets",
-      "year": 1977,
-      "tmdb_id": 47605
-    },
-    {
       "title": "Horror Express",
       "type": "movie",
       "archive_org_id": "Horror_Express",
@@ -457,11 +450,11 @@
       "tmdb_id": 32613
     },
     {
-      "title": "Tarzan and the Green Goddess",
+      "title": "Cosmos: War of the Planets",
       "type": "movie",
-      "archive_org_id": "tarzan_and_the_green_goddess",
-      "year": 1938,
-      "tmdb_id": 76950
+      "archive_org_id": "Cosmos_War_of_the_Planets",
+      "year": 1977,
+      "tmdb_id": 47605
     },
     {
       "title": "Carnival of Souls",
@@ -469,6 +462,13 @@
       "archive_org_id": "CarnivalofSouls",
       "year": 1962,
       "tmdb_id": 16093
+    },
+    {
+      "title": "Tarzan and the Green Goddess",
+      "type": "movie",
+      "archive_org_id": "tarzan_and_the_green_goddess",
+      "year": 1938,
+      "tmdb_id": 76950
     },
     {
       "title": "Japanese Relocation",
@@ -485,11 +485,11 @@
       "tmdb_id": 244625
     },
     {
-      "title": "Shame",
+      "title": "Teaserama",
       "type": "movie",
-      "archive_org_id": "shame_",
-      "year": 1962,
-      "tmdb_id": 76025
+      "archive_org_id": "Teaserama",
+      "year": 1955,
+      "tmdb_id": 70233
     },
     {
       "title": "Quicksand",
@@ -499,11 +499,11 @@
       "tmdb_id": 23342
     },
     {
-      "title": "Teaserama",
+      "title": "Shame",
       "type": "movie",
-      "archive_org_id": "Teaserama",
-      "year": 1955,
-      "tmdb_id": 70233
+      "archive_org_id": "shame_",
+      "year": 1962,
+      "tmdb_id": 76025
     },
     {
       "title": "Bronenosets Potyomkin (Battleship Potemkin)",
