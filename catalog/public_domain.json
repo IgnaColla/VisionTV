@@ -1,5 +1,5 @@
 {
-  "catalog_version": 1797733856,
+  "catalog_version": 1798340339,
   "items": [
     {
       "title": "About Bananas",
@@ -261,18 +261,18 @@
       "tmdb_id": 352941
     },
     {
-      "title": "McLintock!",
-      "type": "movie",
-      "archive_org_id": "mclintok_widescreen",
-      "year": 1963,
-      "tmdb_id": 15263
-    },
-    {
       "title": "Tarzan's Revenge",
       "type": "movie",
       "archive_org_id": "tarzans_revenge",
       "year": 1938,
       "tmdb_id": 76089
+    },
+    {
+      "title": "McLintock!",
+      "type": "movie",
+      "archive_org_id": "mclintok_widescreen",
+      "year": 1963,
+      "tmdb_id": 15263
     },
     {
       "title": "My Favorite Brunette",
@@ -315,6 +315,13 @@
       "archive_org_id": "20000LeaguesUndertheSea",
       "year": 1916,
       "tmdb_id": 30266
+    },
+    {
+      "title": "Hindenburg Explodes",
+      "type": "movie",
+      "archive_org_id": "hindenberg_explodes",
+      "year": 1937,
+      "tmdb_id": 455065
     },
     {
       "title": "Private Life of a Cat",
@@ -457,11 +464,25 @@
       "tmdb_id": 16093
     },
     {
+      "title": "Last Woman On Earth",
+      "type": "movie",
+      "archive_org_id": "last_woman_on_earth1960",
+      "year": 1960,
+      "tmdb_id": 71520
+    },
+    {
       "title": "Tarzan and the Green Goddess",
       "type": "movie",
       "archive_org_id": "tarzan_and_the_green_goddess",
       "year": 1938,
       "tmdb_id": 76950
+    },
+    {
+      "title": "D.O.A.",
+      "type": "movie",
+      "archive_org_id": "doa_1949",
+      "year": 1949,
+      "tmdb_id": 18995
     },
     {
       "title": "Japanese Relocation",
@@ -562,32 +583,11 @@
       "tmdb_id": 79761
     },
     {
-      "title": "Child Bride",
-      "type": "movie",
-      "archive_org_id": "ChildBride",
-      "year": 1938,
-      "tmdb_id": 89581
-    },
-    {
-      "title": "The Amazing Adventure",
-      "type": "movie",
-      "archive_org_id": "amazing_adventure",
-      "year": 1936,
-      "tmdb_id": 35810
-    },
-    {
       "title": "Teenagers from Outer Space",
       "type": "movie",
       "archive_org_id": "teenagers_from_outerspace",
       "year": 1959,
       "tmdb_id": 35139
-    },
-    {
-      "title": "Mr. Robinson Crusoe",
-      "type": "movie",
-      "archive_org_id": "mr_robinson_crusoe",
-      "year": 1932,
-      "tmdb_id": 23253
     }
   ]
 }
